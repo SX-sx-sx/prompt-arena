@@ -1,0 +1,30 @@
+# Service manager runtime
+.run/
+
+# Backend
+backend/.venv/
+backend/.env
+backend/__pycache__/
+backend/**/__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Frontend (root-level; frontend/ has its own)
+node_modules/
+.next/
+out/
+build/
+.env*.local
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+
+# Logs
+*.log
+npm-debug.log*

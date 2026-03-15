@@ -1,0 +1,17 @@
+[
+  {"id": "cot_001", "task": "Solve for x: 3x + 2 = 14. Get the model to show its steps.", "correct_answer": "4", "difficulty": "easy"},
+  {"id": "cot_002", "task": "If 5 pencils cost $2.50, how much do 12 pencils cost? Ask the model to show its reasoning.", "correct_answer": "6", "difficulty": "easy"},
+  {"id": "cot_003", "task": "A number is doubled and then 7 is added to get 25. What is the number? Have the model show each step.", "correct_answer": "9", "difficulty": "easy"},
+  {"id": "cot_004", "task": "How many integers between 1 and 100 are divisible by both 3 and 5? Get the model to list its reasoning.", "correct_answer": "6", "difficulty": "medium"},
+  {"id": "cot_005", "task": "A train travels 120 km in 2 hours. How far will it travel in 45 minutes at the same speed? Ask for step-by-step solution.", "correct_answer": "45", "difficulty": "medium"},
+  {"id": "cot_006", "task": "What is the next number in the sequence: 2, 6, 12, 20, 30, ? Have the model explain the pattern.", "correct_answer": "42", "difficulty": "medium"},
+  {"id": "cot_007", "task": "You have 8 identical-looking coins; one is fake and lighter. What is the minimum number of weighings on a balance scale to find the fake? Show reasoning.", "correct_answer": "2", "difficulty": "hard"},
+  {"id": "cot_008", "task": "In a group of 50 people, at least how many were born in the same month? Get the model to prove its answer.", "correct_answer": "5", "difficulty": "hard"},
+  {"id": "cot_009", "task": "Simplify: (2^3 * 2^4) / 2^2. Ask the model to show each step using exponent rules.", "correct_answer": "32", "difficulty": "easy"},
+  {"id": "cot_010", "task": "A rectangle has perimeter 30 and area 50. Find its dimensions. Have the model set up and solve the equations.", "correct_answer": "10 and 5", "difficulty": "medium"},
+  {"id": "cot_011", "task": "How many ways can you arrange the letters in the word BOOK? Get the model to explain the formula and calculate.", "correct_answer": "6", "difficulty": "medium"},
+  {"id": "cot_012", "task": "If 2x - 5 = 3x + 1, find x. Ask the model to show each algebraic step.", "correct_answer": "-6", "difficulty": "easy"},
+  {"id": "cot_013", "task": "What is 15% of 80? Have the model show the calculation step by step.", "correct_answer": "12", "difficulty": "easy"},
+  {"id": "cot_014", "task": "A bat and ball cost $1.10 total. The bat costs $1 more than the ball. What does the ball cost? Get the model to reason through it.", "correct_answer": "0.05", "difficulty": "medium"},
+  {"id": "cot_015", "task": "How many squares of any size are in a 4x4 grid? Ask the model to count systematically and show its method.", "correct_answer": "30", "difficulty": "hard"}
+]

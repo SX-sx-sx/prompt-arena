@@ -1,0 +1,10 @@
+[
+  {"id": "ab_001", "spec": "A CLI todo app: add a task, list all tasks, mark one as complete. Single Python file, use a list to store tasks.", "difficulty": "easy", "hints": ["Use input() for commands", "Keep tasks in a list of strings"]},
+  {"id": "ab_002", "spec": "A Python script that reads a CSV file and prints the sum of the second column. Handle missing file gracefully.", "difficulty": "easy", "hints": ["Use csv module or split lines", "Check if file exists"]},
+  {"id": "ab_003", "spec": "A simple REST API in Python (Flask or FastAPI): GET /items returns a list of items, POST /items adds one. In-memory list is fine.", "difficulty": "medium", "hints": ["One list for storage", "Return JSON"]},
+  {"id": "ab_004", "spec": "A JavaScript function that takes an array of numbers and returns a new array with only the even numbers, using filter.", "difficulty": "easy", "hints": ["Array.prototype.filter", "n % 2 === 0"]},
+  {"id": "ab_005", "spec": "A Node.js script that reads a JSON file and writes a new file with only the 'name' and 'email' fields of each object.", "difficulty": "medium", "hints": ["fs.readFileSync / writeFileSync", "JSON.parse and map"]},
+  {"id": "ab_006", "spec": "A Python class Calculator with methods add, subtract, multiply, divide. Handle divide by zero.", "difficulty": "easy", "hints": ["Raise ValueError or return None for divide by zero"]},
+  {"id": "ab_007", "spec": "A small HTML page with a form: name and favorite color. On submit, show 'Hello <name>, your color is <color>' below the form. No backend.", "difficulty": "medium", "hints": ["preventDefault", "getElementById", "innerText"]},
+  {"id": "ab_008", "spec": "A Python script that takes a directory path and prints all .txt files in it (and subdirs) with their sizes. Use pathlib.", "difficulty": "medium", "hints": ["pathlib.Path.rglob", "stat().st_size"]}
+]

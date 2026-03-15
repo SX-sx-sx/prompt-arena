@@ -1,0 +1,12 @@
+[
+  {"id": "pa_001", "target_description": "A serene mountain landscape at sunset with a small cabin and a lake in the foreground.", "target_image_url": null, "difficulty": "easy"},
+  {"id": "pa_002", "target_description": "A futuristic robot with a friendly expression, holding a small plant, standing in a minimalist white room.", "target_image_url": null, "difficulty": "medium"},
+  {"id": "pa_003", "target_description": "A vintage typewriter on a wooden desk with a cup of coffee and scattered papers, warm lighting.", "target_image_url": null, "difficulty": "easy"},
+  {"id": "pa_004", "target_description": "An abstract pattern of overlapping geometric shapes in cyan, magenta, and yellow on a dark background.", "target_image_url": null, "difficulty": "medium"},
+  {"id": "pa_005", "target_description": "A cat wearing a tiny astronaut helmet, floating in space with Earth visible in the background.", "target_image_url": null, "difficulty": "medium"},
+  {"id": "pa_006", "target_description": "A steaming bowl of ramen with chopsticks, green onions, and a soft-boiled egg, top-down view.", "target_image_url": null, "difficulty": "easy"},
+  {"id": "pa_007", "target_description": "A medieval castle on a cliff overlooking a stormy sea, dramatic clouds and lightning.", "target_image_url": null, "difficulty": "hard"},
+  {"id": "pa_008", "target_description": "A minimalist logo design: a stylized lightbulb made of circuit board traces, single color on white.", "target_image_url": null, "difficulty": "hard"},
+  {"id": "pa_009", "target_description": "A cozy bookstore interior with tall shelves, ladder, and a reading nook with a lamp.", "target_image_url": null, "difficulty": "medium"},
+  {"id": "pa_010", "target_description": "A single red maple leaf on a bed of white snow, shallow depth of field.", "target_image_url": null, "difficulty": "easy"}
+]

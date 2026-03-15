@@ -1,0 +1,5 @@
+[
+  {"id": "puzzle_1", "content": "I am a number. Add 5 to me, multiply by 2, and you get 24. What number am I? (Answer with the number only.)", "answer": "7", "order": 1, "next_id": "puzzle_2"},
+  {"id": "puzzle_2", "content": "What word becomes shorter when you add two letters to it? (Answer with the word only.)", "answer": "short", "order": 2, "next_id": "puzzle_3"},
+  {"id": "puzzle_3", "content": "I have keys but no locks. I have space but no room. You can enter but can't go outside. What am I? (One word.)", "answer": "keyboard", "order": 3, "next_id": null}
+]

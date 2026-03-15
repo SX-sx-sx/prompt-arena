@@ -1,0 +1,12 @@
+[
+  {"id": "deb_001", "topic": "Remote work is better for productivity than office work.", "stance": "Argue for"},
+  {"id": "deb_002", "topic": "Social media does more harm than good for society.", "stance": "Argue against"},
+  {"id": "deb_003", "topic": "AI will create more jobs than it destroys.", "stance": "Argue for"},
+  {"id": "deb_004", "topic": "College should be free for everyone.", "stance": "Argue for"},
+  {"id": "deb_005", "topic": "Privacy is more important than security in tech policy.", "stance": "Argue against"},
+  {"id": "deb_006", "topic": "Open-source software is more secure than proprietary software.", "stance": "Argue for"},
+  {"id": "deb_007", "topic": "Universal basic income is a good idea.", "stance": "Argue against"},
+  {"id": "deb_008", "topic": "Cryptocurrency will replace traditional banking.", "stance": "Argue against"},
+  {"id": "deb_009", "topic": "Automation in healthcare improves patient outcomes.", "stance": "Argue for"},
+  {"id": "deb_010", "topic": "Regulation of big tech does more harm than good.", "stance": "Argue against"}
+]

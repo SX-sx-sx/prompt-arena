@@ -1,0 +1,10 @@
+[
+  {"id": "co_001", "language": "python", "code": "def sum_list(lst):\n  s = 0\n  for i in range(len(lst)):\n    s = s + lst[i]\n  return s", "hint": "Consider using built-in or a simpler loop.", "difficulty": "easy"},
+  {"id": "co_002", "language": "python", "code": "def count_evens(nums):\n  count = 0\n  for n in nums:\n    if n % 2 == 0:\n      count = count + 1\n  return count", "hint": "A one-liner is possible.", "difficulty": "easy"},
+  {"id": "co_003", "language": "javascript", "code": "function getIds(users) {\n  var ids = [];\n  for (var i = 0; i < users.length; i++) {\n    ids.push(users[i].id);\n  }\n  return ids;\n}", "hint": "Use a modern array method.", "difficulty": "easy"},
+  {"id": "co_004", "language": "python", "code": "def squares(n):\n  result = []\n  for i in range(n):\n    result.append(i * i)\n  return result", "hint": "List comprehension or generator.", "difficulty": "easy"},
+  {"id": "co_005", "language": "python", "code": "def merge_dicts(a, b):\n  c = {}\n  for k in a:\n    c[k] = a[k]\n  for k in b:\n    c[k] = b[k]\n  return c", "hint": "Python has a built-in for merging dicts.", "difficulty": "medium"},
+  {"id": "co_006", "language": "javascript", "code": "function isAllPositive(arr) {\n  for (var i = 0; i < arr.length; i++) {\n    if (arr[i] <= 0) return false;\n  }\n  return true;\n}", "hint": "Use an array method that tests every element.", "difficulty": "easy"},
+  {"id": "co_007", "language": "python", "code": "def first_n(iterable, n):\n  result = []\n  for i, x in enumerate(iterable):\n    if i >= n:\n      break\n    result.append(x)\n  return result", "hint": "Standard library has a function for this.", "difficulty": "medium"},
+  {"id": "co_008", "language": "python", "code": "def unique(seq):\n  seen = set()\n  out = []\n  for x in seq:\n    if x not in seen:\n      seen.add(x)\n      out.append(x)\n  return out", "hint": "Preserve order; consider dict or set.", "difficulty": "medium"}
+]

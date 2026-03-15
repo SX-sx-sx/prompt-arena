@@ -1,0 +1,17 @@
+[
+  {"id": "ps_001", "task": "Write exactly one sentence that explains what an API is."},
+  {"id": "ps_002", "task": "List exactly 3 benefits of version control in software development."},
+  {"id": "ps_003", "task": "Give a one-sentence definition of machine learning."},
+  {"id": "ps_004", "task": "Name one programming language that is commonly used for data science."},
+  {"id": "ps_005", "task": "In one short sentence, what is the purpose of a database index?"},
+  {"id": "ps_006", "task": "Write a single sentence describing what REST stands for and what it means."},
+  {"id": "ps_007", "task": "List exactly 2 differences between SQL and NoSQL databases."},
+  {"id": "ps_008", "task": "In one sentence, what is the difference between authentication and authorization?"},
+  {"id": "ps_009", "task": "Give a one-line explanation of what a cookie is in web development."},
+  {"id": "ps_010", "task": "Name two HTTP methods and what they are typically used for."},
+  {"id": "ps_011", "task": "In one sentence, what is continuous integration (CI)?"},
+  {"id": "ps_012", "task": "List exactly 3 qualities of good variable names in code."},
+  {"id": "ps_013", "task": "Give a one-sentence definition of a software bug."},
+  {"id": "ps_014", "task": "What does CPU stand for? Answer in one short sentence."},
+  {"id": "ps_015", "task": "In one sentence, what is the role of a load balancer?"}
+]

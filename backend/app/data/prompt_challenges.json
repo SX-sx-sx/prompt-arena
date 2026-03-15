@@ -1,0 +1,17 @@
+[
+  {"id": "pm_001", "task": "Write an email to your professor asking for a deadline extension.", "category": "basic_prompts", "difficulty": "easy"},
+  {"id": "pm_002", "task": "Summarize the concept of machine learning in 3 sentences.", "category": "basic_prompts", "difficulty": "easy"},
+  {"id": "pm_003", "task": "Explain photosynthesis to a 10-year-old.", "category": "basic_prompts", "difficulty": "easy"},
+  {"id": "pm_004", "task": "Write a product description for a wireless charger.", "category": "basic_prompts", "difficulty": "easy"},
+  {"id": "pm_005", "task": "Create a tweet announcing a new app launch.", "category": "basic_prompts", "difficulty": "easy"},
+  {"id": "pm_006", "task": "Plan a 3-day trip to Tokyo under $800 including food and attractions.", "category": "structured_prompts", "difficulty": "medium"},
+  {"id": "pm_007", "task": "Write a comparison of Python vs JavaScript for a beginner developer.", "category": "structured_prompts", "difficulty": "medium"},
+  {"id": "pm_008", "task": "Create a weekly meal plan for a vegetarian athlete on a $50 budget.", "category": "structured_prompts", "difficulty": "medium"},
+  {"id": "pm_009", "task": "Draft a job posting for a junior frontend developer at a startup.", "category": "structured_prompts", "difficulty": "medium"},
+  {"id": "pm_010", "task": "Write a bug report for a login page that crashes on mobile.", "category": "structured_prompts", "difficulty": "medium"},
+  {"id": "pm_011", "task": "Design a database schema for a social media app. Include tables, relationships, and explain your choices.", "category": "complex_prompts", "difficulty": "hard"},
+  {"id": "pm_012", "task": "Write a technical proposal for migrating a monolith to microservices.", "category": "complex_prompts", "difficulty": "hard"},
+  {"id": "pm_013", "task": "Create a lesson plan for teaching AI ethics to high school students.", "category": "complex_prompts", "difficulty": "hard"},
+  {"id": "pm_014", "task": "Draft a product requirements document for a food delivery app's rating system.", "category": "complex_prompts", "difficulty": "hard"},
+  {"id": "pm_015", "task": "Write a troubleshooting guide for common Docker container issues.", "category": "complex_prompts", "difficulty": "hard"}
+]
